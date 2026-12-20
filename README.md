@@ -1,16 +1,51 @@
-# React + Vite
+# Thamarai Selvan – Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio website.
 
-Currently, two official plugins are available:
+This portfolio showcases my professional background, technical skills, projects, and experience in Electronics and Instrumentation Engineering.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Live Website:** https://thamaraiselvan.in
 
-## React Compiler
+## About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I am an Electronics and Instrumentation Engineering graduate interested in industrial automation, instrumentation, control systems, and engineering technologies.
 
-## Expanding the ESLint configuration
+This portfolio serves as a platform to showcase my professional profile, technical interests, and projects.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
+- Framer Motion
+
+## Features
+
+- Responsive website design
+- Interactive user interface
+- Professional profile and skills presentation
+- Project showcase
+- Contact section
+
+## Deployment
+
+The website is hosted on **Cloudflare Workers** using static assets.
+
+The GitHub repository is connected to Cloudflare for automated deployments from the `main` branch.
+
+Changes pushed to the production branch can trigger a new deployment.
+
+## Repository
+
+GitHub: https://github.com/Thamaraiselvanab/portfolio
+
+## Contact
+
+For professional enquiries and collaboration opportunities, please visit:
+
+https://thamaraiselvan.in
+
+---
+
+© Thamarai Selvan. All rights reserved.
